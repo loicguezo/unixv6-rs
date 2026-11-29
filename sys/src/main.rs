@@ -1,3 +1,4 @@
+#![cfg_attr(target_arch = "mips", feature(asm_experimental_arch))]
 #![cfg_attr(target_os = "none", no_std)]
 #![cfg_attr(target_os = "none", no_main)]
 #![allow(dead_code)]
