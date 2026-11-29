@@ -2,7 +2,7 @@
 
 ## Installation Guides
 
-- **MIPS32**: [src/arch/mips32/README.md](src/arch/mips32/README.md)
+- **MIPS32**: [src/arch/mips32/README.md](sys/src/arch/mips32/README.md)
 
 ## References
 
