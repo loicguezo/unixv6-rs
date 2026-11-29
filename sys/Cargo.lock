@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "unixv6-mips-rs"
+name = "sys"
 version = "0.1.0"

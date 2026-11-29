@@ -1,0 +1,16 @@
+[default_config]
+version = "0.10.1"
+assembler = "gas"
+instruction_set = "mips"
+
+[default_config.opts]
+compiler = "clang"
+compile_flags_txt = [
+	"-fsyntax-only",
+	"-x",
+	"assembler-with-cpp",
+	"--target=mipsel-unknown-none",
+	"-march=mips32",
+]
+diagnostics = true
+default_diagnostics = false
