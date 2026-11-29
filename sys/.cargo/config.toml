@@ -1,8 +1,8 @@
-[build]
-target = "mipsel-unknown-none"
+# [build]
+# target = "mipsel-unknown-none"
 
 [target.mipsel-unknown-none]
-rustflags = ["-C", "link-arg=-Tlinker.ld"]
+rustflags = ["-C", "link-arg=-Tsys/src/arch/mips32/linker.ld"]
 
 [unstable]
 build-std = ["core", "compiler_builtins"]
